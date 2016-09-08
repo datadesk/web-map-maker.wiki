@@ -44,3 +44,4 @@ Anticipated release - Sept. 30, 2016
 - layers pallette
 - click to highlight road
 - Betty LA layer with just black and white styles
+- Toggle between print/web styles
