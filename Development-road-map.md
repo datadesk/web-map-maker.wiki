@@ -37,7 +37,7 @@ Anticipated release - Sept. 30, 2016
 
 
 ## Future possible features
-- import kml files
+- import kml/shapefile/geojson files
 - could scale be draggable?
 - option to hide park boundaries
 - SVG export option?
