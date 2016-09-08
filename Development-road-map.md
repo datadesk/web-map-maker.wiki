@@ -1,21 +1,45 @@
-Welcome to the web-map-maker wiki!
+Features for the tool used by the L.A. Times graphics team to build maps quickly from open-source good data.
 
-- fix measurement scale (seems off from Google)
+## 2.0 - Moving to vector
+- Anticipated release - Sept. 30, 2016
+- [ ] Replicating features from 1.0
+  - [ ] Latitude and Longitude search
+  - [ ] Custom text box
+  - [ ] Relief world option
+  - [x] size select
+  - [x] styles
+- [x] Switch to vector tiles
+- [x] Add pixel and column grid 
+- [ ] Custom label placement
+  - [ ] Neighborhood names? city names at certain zoom levels?
+  - [ ] Be able to adjust the freeway shields
+- [ ] Ability to turn on/off transit and buildings
+- [ ] Fix/omit measurement scale
+
+
+## 2.1 Proposed 
 - add option to add county lines
+- option to send image straight p2p
 - tie into boundaries to quickly add city borders
+
+## 2.2 Proposed
+- hide any labels that are cut by the border of the map area
+- longer pointer that could be moved around (but put stays where it is)
+- drawing tools?
+
+## 2.3 Proposed
 - two images for export - one web RGB and one print CMYK (or SVG?)
+
+## 2.4 Proposed
 - option to add inset map with placement option
 - several options for geojson added data (like LA City boundary and ability to style)
-- longer pointer that could be moved around (but put stays where it is)
-- option to send image straight p2p
-- drawing tools?
-- neighborhood names? city names at certain zoom levels?
-- be able to adjust the freeway shields
+
+
+## Future possible features
 - import kml files
 - could scale be draggable?
 - option to hide park boundaries
 - SVG export option?
-- hide any labels that are cut by the border of the map area
 - layers pallette
 - click to highlight road
 - Betty LA layer with just black and white styles
