@@ -6,6 +6,7 @@ Anticipated release - Sept. 30, 2016
   - [ ] Latitude and Longitude search
   - [ ] Custom text box
   - [ ] Relief world option
+  - [ ] GeoJSON support 
   - [x] size select
   - [x] styles
 - [x] Switch to vector tiles
