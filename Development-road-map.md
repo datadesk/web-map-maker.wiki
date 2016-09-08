@@ -7,7 +7,7 @@ Anticipated release - Sept. 30, 2016
   - [ ] Custom text box
   - [ ] Relief world option
   - [ ] GeoJSON support 
-  - [ ] Support for video size (1920 x 1080)
+  - [x] Support for video size (1920 x 1080)
   - [x] size select
   - [x] styles
 - [x] Switch to vector tiles
