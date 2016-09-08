@@ -1,0 +1,21 @@
+Welcome to the web-map-maker wiki!
+
+- fix measurement scale (seems off from Google)
+- add option to add county lines
+- tie into boundaries to quickly add city borders
+- two images for export - one web RGB and one print CMYK (or SVG?)
+- option to add inset map with placement option
+- several options for geojson added data (like LA City boundary and ability to style)
+- longer pointer that could be moved around (but put stays where it is)
+- option to send image straight p2p
+- drawing tools?
+- neighborhood names? city names at certain zoom levels?
+- be able to adjust the freeway shields
+- import kml files
+- could scale be draggable?
+- option to hide park boundaries
+- SVG export option?
+- hide any labels that are cut by the border of the map area
+- layers pallette
+- click to highlight road
+- Betty LA layer with just black and white styles
