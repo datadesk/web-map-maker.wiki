@@ -20,7 +20,7 @@ Anticipated release - Sept. 30, 2016
 
 ## 2.1 Proposed 
 - add option to add county lines
-- option to send image straight p2p
+- option to send image/blurb straight p2p
 - tie into boundaries to quickly add city borders
 
 ## 2.2 Proposed
