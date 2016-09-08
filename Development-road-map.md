@@ -1,7 +1,7 @@
 Features for the tool used by the L.A. Times graphics team to build maps quickly from open-source good data.
 
 ## 2.0 - Moving to vector
-- Anticipated release - Sept. 30, 2016
+Anticipated release - Sept. 30, 2016
 - [ ] Replicating features from 1.0
   - [ ] Latitude and Longitude search
   - [ ] Custom text box
