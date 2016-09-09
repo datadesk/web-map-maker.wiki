@@ -6,7 +6,7 @@ Anticipated release - Sept. 30, 2016
   - [ ] Latitude and Longitude search
   - [ ] Custom text box
   - [ ] Relief world option
-  - [ ] GeoJSON support 
+  - [x] GeoJSON support 
   - [x] Support for video sizes (1920 x 1080 and a version 2x that)
   - [x] size select
   - [x] styles
