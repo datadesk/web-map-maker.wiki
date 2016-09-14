@@ -12,7 +12,7 @@ Anticipated release - Sept. 30, 2016
   - [x] styles
 - [x] Switch to vector tiles
 - [x] Add pixel and column grid
-- [ ] Mapzen Search
+- [x] Mapzen Search
 - [ ] Custom label placement
   - [ ] Neighborhood names? city names at certain zoom levels?
   - [ ] Be able to adjust the freeway shields
