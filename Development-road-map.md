@@ -34,7 +34,7 @@ Anticipated release - Sept. 30, 2016
 - two images for export - one web RGB and one print CMYK (or SVG?)
 
 ## 2.4 Proposed
-- option to add inset map with placement option
+- option to add inset map with placement option (could be a vertical halving of the map)
 - several options for geojson added data (like LA City boundary and ability to style)
 
 
