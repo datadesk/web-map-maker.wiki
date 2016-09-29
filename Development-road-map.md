@@ -15,7 +15,6 @@ Anticipated release - Sept. 30, 2016
 - [x] Mapzen Search
 - [ ] auto labels options
 - [ ] Ability to turn on/off transit and buildings
-- [ ] Fix/omit measurement scale
 
 
 ## 2.1 Proposed 
@@ -25,6 +24,7 @@ Anticipated release - Sept. 30, 2016
 - [ ] Custom label placement
   - [ ] Neighborhood names? city names at certain zoom levels?
   - [ ] Be able to adjust the freeway shields
+- [ ] Fix/omit measurement scale
 
 ## 2.2 Proposed
 - hide any labels that are cut by the border of the map area
