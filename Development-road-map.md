@@ -13,9 +13,7 @@ Anticipated release - Sept. 30, 2016
 - [x] Switch to vector tiles
 - [x] Add pixel and column grid
 - [x] Mapzen Search
-- [ ] Custom label placement
-  - [ ] Neighborhood names? city names at certain zoom levels?
-  - [ ] Be able to adjust the freeway shields
+- [ ] auto labels options
 - [ ] Ability to turn on/off transit and buildings
 - [ ] Fix/omit measurement scale
 
@@ -24,6 +22,9 @@ Anticipated release - Sept. 30, 2016
 - add option to add county lines
 - option to send image/blurb straight p2p
 - tie into boundaries to quickly add city borders
+- [ ] Custom label placement
+  - [ ] Neighborhood names? city names at certain zoom levels?
+  - [ ] Be able to adjust the freeway shields
 
 ## 2.2 Proposed
 - hide any labels that are cut by the border of the map area
