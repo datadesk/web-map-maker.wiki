@@ -13,8 +13,8 @@ Anticipated release - Sept. 30, 2016
 - [x] Switch to vector tiles
 - [x] Add pixel and column grid
 - [x] Mapzen Search
-- [ ] auto labels options
-- [ ] Ability to turn on/off transit and buildings
+- [x] auto labels options
+- [x] Ability to turn on/off transit and buildings
 
 
 ## 2.1 Proposed 
