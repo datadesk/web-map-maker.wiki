@@ -30,6 +30,7 @@ Released February 2017
 - "People's Republic of China" changed to "China"
 - Non-California highway shields get style
 - Style imported GeoJSON
+- remove unpopular zoom/pan freeze options
 
 ## Future possible features
 - drawing tools?
